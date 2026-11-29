@@ -1,5 +1,5 @@
 // VIRA — Service Worker (بيخلي السيستم يتثبت كتطبيق). مش بيخزن أي بيانات حجوزات.
-var CACHE = 'vira-shell-v1';
+var CACHE = 'vira-shell-v2';
 var SHELL = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './favicon.png'];
 self.addEventListener('install', function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); })); self.skipWaiting(); });
 self.addEventListener('activate', function (e) {
